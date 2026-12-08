@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0c" />
+    <meta name="description"
+        content="Hafez Halakou — Front-end developer, Computer Engineering student, gamer and boxing enthusiast from Iran." />
+    <meta property="og:title" content="Hafez Halakou — Front-end Developer" />
+    <meta property="og:description"
+        content="I build thoughtful digital experiences with code, curiosity and a little obsession with details." />
+    <meta property="og:type" content="website" />
+
+    <title>حافظ هلاکو — توسعه‌دهنده فرانت‌اند</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true">
+        <span id="scrollProgress"></span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+
+        <a class="brand" href="#top" aria-label="Hafez Halakou home">
+            <span class="brand-mark">H<span>.</span></span>
+            <span class="brand-name">HAFEZ <b>HALAKOU</b></span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
+            <a href="#journey" data-fa="مسیر من" data-en="Journey">مسیر من</a>
+            <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+            <a href="#work" data-fa="پروژه‌ها" data-en="Work">پروژه‌ها</a>
+            <a href="#interests" data-fa="علایق" data-en="Interests">علایق</a>
+            <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">
+                EN <span>↗</span>
+            </button>
+
+            <a class="header-cta" href="#contact">
+                <span data-fa="بیا صحبت کنیم" data-en="Let's talk">بیا صحبت کنیم</span>
+                <span class="arrow">↗</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section-shell" aria-labelledby="heroTitle">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow reveal">
+                    <span class="status-dot"></span>
+                    <span data-fa="سلام، من حافظم؛ از ایران" data-en="HEY, I'M HAFEZ — BASED IN IRAN">سلام، من حافظم؛ از
+                        ایران</span>
+                    <span class="eyebrow-line"></span>
+                    <span class="mono">01 / 06</span>
+                </div>
+
+                <h1 id="heroTitle" class="hero-title reveal delay-1">
+                    <span data-fa="ایده‌ها را" data-en="I turn ideas">ایده‌ها را</span>
+                    <span class="title-accent" data-fa="به تجربه‌های" data-en="into digital">به تجربه‌های</span>
+                    <span data-fa="دیجیتال تبدیل می‌کنم." data-en="experiences.">دیجیتال تبدیل می‌کنم.</span>
+                </h1>
+
+                <p class="hero-description reveal delay-2"
+                    data-fa="توسعه‌دهنده فرانت‌اند ۱۹ ساله و دانشجوی مهندسی کامپیوترم. عاشق ساختن رابط‌هایی هستم که در عین سادگی، شخصیت و جزئیات دارند."
+                    data-en="I'm a 19-year-old front-end developer and Computer Engineering student. I love building interfaces that feel simple, yet full of character and thoughtful details.">
+                    توسعه‌دهنده فرانت‌اند ۱۹ ساله و دانشجوی مهندسی کامپیوترم. عاشق ساختن رابط‌هایی هستم که در عین سادگی،
+                    شخصیت و جزئیات دارند.
+                </p>
+
+                <div class="hero-actions reveal delay-3">
+
+                    <a class="button button-primary" href="#work">
+                        <span data-fa="دیدن پروژه‌ها" data-en="Explore my work">دیدن پروژه‌ها</span>
+                        <span class="button-arrow">↗</span>
+                    </a>
+
+                    <a class="text-link" href="#about">
+                        <span data-fa="بیشتر درباره من" data-en="More about me">بیشتر درباره من</span>
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-meta reveal delay-3">
+                    <span>
+                        <i class="meta-line"></i>
+                        <span data-fa="دانشجو در دانشگاه شمس" data-en="Studying at Shams University">دانشجو در دانشگاه
+                            شمس</span>
+                    </span>
+
+                    <span class="mono">IRAN / GONBAD-E KAVUS</span>
+                </div>
+
+            </div>
+
+            <!-- HERO ART -->
+            <div class="hero-art reveal delay-2" aria-label="Decorative developer illustration">
+
+                <div class="art-grid"></div>
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="orbit-dot dot-one"></div>
+                <div class="orbit-dot dot-two"></div>
+                <div class="orbit-dot dot-three"></div>
+
+                <div class="portrait-card tilt-card">
+
+                    <div class="portrait-top">
+                        <span class="mono">HH / IR</span>
+                        <span class="live-indicator">
+                            <i></i> DESIGN / CODE / CURIOSITY
+                        </span>
+                    </div>
+
+                    <div class="monogram-wrap">
+                        <div class="monogram-ring"></div>
+                        <div class="monogram">H<span>.</span></div>
+                        <span class="monogram-cross cross-a">+</span>
+                        <span class="monogram-cross cross-b">+</span>
+                    </div>
+
+                    <div class="portrait-bottom">
+                        <div>
+                            <strong>Hafez Halakou</strong>
+                            <span data-fa="توسعه‌دهنده فرانت‌اند" data-en="Front-end developer">توسعه‌دهنده
+                                فرانت‌اند</span>
+                        </div>
+                        <span class="portrait-index mono">IR / 019</span>
+                    </div>
+
+                </div>
+
+                <div class="float-chip chip-code">
+                    <span class="chip-icon">&lt;/&gt;</span>
+                    <span>HTML <b>CSS</b> JS</span>
+                </div>
+
+                <div class="float-chip chip-focus">
+                    <span class="focus-pulse"></span>
+                    <span data-fa="در حال ساختن" data-en="Currently creating">در حال ساختن</span>
+                </div>
+
+                <div class="art-caption mono">CREATIVE MIND / DEVELOPER HANDS</div>
+
+            </div>
+
+            <div class="hero-bottom-mark">
+                <span class="mono">SCROLL TO EXPLORE</span>
+                <span class="scroll-stem"><i></i></span>
+            </div>
+
+        </section>
+
+        <!-- MOVING TEXT -->
+        <section class="intro-strip" aria-label="Introduction">
+            <div class="ticker-track">
+                <span>DESIGN MINDED <b>✳</b> CODE DRIVEN <b>✳</b> ALWAYS LEARNING <b>✳</b> DETAIL OBSESSED
+                    <b>✳</b></span>
+                <span aria-hidden="true">DESIGN MINDED <b>✳</b> CODE DRIVEN <b>✳</b> ALWAYS LEARNING <b>✳</b> DETAIL
+                    OBSESSED <b>✳</b></span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="content-section about-section section-shell" id="about">
+
+            <div class="section-heading reveal">
+                <span class="section-number mono">01 — ABOUT</span>
+                <span class="section-kicker" data-fa="کمی درباره من" data-en="A LITTLE INTRO">کمی درباره من</span>
+            </div>
+
+            <div class="about-layout">
+
+                <h2 class="section-title reveal" data-fa="کنجکاوی، سوختِ <em>مسیر من</em> است."
+                    data-en="Curiosity is the fuel behind <em>my journey.</em>">
+                    کنجکاوی، سوختِ <em>مسیر من</em> است.
+                </h2>
+
+                <div class="about-text reveal delay-1">
+
+                    <p data-fa="من حافظ هلاکو هستم؛ یک توسعه‌دهنده فرانت‌اند از ایران که از تبدیل ایده‌ها به تجربه‌های واقعی روی صفحه لذت می‌برد. برای من کدنویسی فقط نوشتن دستورها نیست؛ ترکیبی از حل مسئله، خلاقیت و توجه به جزئیات است."
+                        data-en="I'm Hafez Halakou, a front-end developer from Iran who enjoys turning ideas into real experiences on screen. To me, coding is more than writing instructions — it's a mix of problem-solving, creativity and attention to detail.">
+                        من حافظ هلاکو هستم؛ یک توسعه‌دهنده فرانت‌اند از ایران که از تبدیل ایده‌ها به تجربه‌های واقعی روی
+                        صفحه لذت می‌برد. برای من کدنویسی فقط نوشتن دستورها نیست؛ ترکیبی از حل مسئله، خلاقیت و توجه به
+                        جزئیات است.
+                    </p>
+
+                    <p data-fa="در کنار برنامه‌نویسی، دنیای گیمینگ و ورزش بوکس همیشه بخشی از زندگی من بوده‌اند؛ دو علاقه متفاوت که هر دو تمرکز، تمرین و پیشرفت مداوم می‌خواهند."
+                        data-en="Outside of code, gaming and boxing are two big parts of my life — different worlds that both demand focus, practice and constant progress.">
+                        در کنار برنامه‌نویسی، دنیای گیمینگ و ورزش بوکس همیشه بخشی از زندگی من بوده‌اند؛ دو علاقه متفاوت
+                        که هر دو تمرکز، تمرین و پیشرفت مداوم می‌خواهند.
+                    </p>
+
+                    <a class="inline-link" href="#contact">
+                        <span data-fa="بیشتر آشنا شویم" data-en="Get to know me">بیشتر آشنا شویم</span>
+                        <span>↗</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- PERSONAL FACTS -->
+            <div class="fact-grid reveal">
+
+                <div class="fact-cell">
+                    <span class="fact-label mono" data-fa="سن" data-en="AGE">سن</span>
+                    <strong>19</strong>
+                    <small data-fa="و همیشه در حال یادگیری" data-en="& always learning">و همیشه در حال یادگیری</small>
+                </div>
+
+                <div class="fact-cell">
+                    <span class="fact-label mono" data-fa="موقعیت" data-en="LOCATION">موقعیت</span>
+                    <strong class="fact-word" data-fa="ایران" data-en="IRAN">ایران</strong>
+                    <small data-fa="گنبد کاووس" data-en="Gonbad-e Kavus">گنبد کاووس</small>
+                </div>
+
+                <div class="fact-cell">
+                    <span class="fact-label mono" data-fa="حوزه" data-en="FOCUS">حوزه</span>
+                    <strong class="fact-word" data-fa="فرانت‌اند" data-en="FRONT-END">فرانت‌اند</strong>
+                    <small data-fa="وب و تجربه کاربری" data-en="Web & user experience">وب و تجربه کاربری</small>
+                </div>
+
+                <div class="fact-cell">
+                    <span class="fact-label mono" data-fa="وضعیت" data-en="STATUS">وضعیت</span>
+                    <strong class="fact-word" data-fa="دانشجو" data-en="STUDENT">دانشجو</strong>
+                    <small data-fa="مهندسی کامپیوتر" data-en="Computer Engineering">مهندسی کامپیوتر</small>
+                </div>
+
+            </div>
+
+            <!-- ANIMATED CROWD -->
+            <div class="crowd-showcase reveal" aria-label="Animated crowd illustration">
+
+                <div class="crowd-copy">
+                    <span class="mono crowd-eyebrow">MORE THAN A PROFILE / 019</span>
+
+                    <h3 data-fa="هر مسیر، با <em>قدم اول</em> شروع می‌شود."
+                        data-en="Every journey starts with <em>one step.</em>">
+                        هر مسیر، با <em>قدم اول</em> شروع می‌شود.
+                    </h3>
+
+                    <p data-fa="در حال یادگیری، تجربه کردن و ساختن؛ قدم به قدم."
+                        data-en="Learning, experimenting and building — one step at a time.">
+                        در حال یادگیری، تجربه کردن و ساختن؛ قدم به قدم.
+                    </p>
+                </div>
+
+                <canvas id="crowdCanvas" class="crowd-canvas" aria-hidden="true"></canvas>
+                <span class="crowd-ground-line" aria-hidden="true"></span>
+
+            </div>
+        </section>
+
+        <!-- AIRCRAFT JOURNEY -->
+        <section class="journey-section" id="journey" aria-labelledby="journeyTitle">
+
+            <div class="journey-stage">
+
+                <div class="journey-ground" id="journeyGround" aria-hidden="true">
+
+                    <div class="journey-runway">
+                        <div class="journey-threshold">
+                            <i></i><i></i><i></i><i></i>
+                            <i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <span class="journey-runway-number mono">27</span>
+                        <span class="journey-runway-center"></span>
+                    </div>
+
+                    <svg class="journey-paint" viewBox="0 0 100 620" preserveAspectRatio="none">
+                        <polyline class="journey-tire-marks" points="63,0 63,90 61,130 55,175 55,220 63,265 63,376" />
+                        <polyline class="journey-route-line" points="63,0 63,90 61,130 55,175 55,220 63,265 63,376" />
+                    </svg>
+
+                    <span class="journey-edge-light" style="top:3%;left:calc(63% - 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:3%;left:calc(63% + 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:12%;left:calc(62% - 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:12%;left:calc(62% + 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:22%;left:calc(55% - 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:22%;left:calc(55% + 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:33%;left:calc(56% - 14vmin)"></span>
+                    <span class="journey-edge-light" style="top:33%;left:calc(56% + 14vmin)"></span>
+
+                    <span class="journey-mark journey-mark-one mono" style="top:19%;left:69%">01</span>
+                    <span class="journey-mark journey-mark-two mono" style="top:34%;left:61%">02</span>
+                    <span class="journey-mark journey-mark-three mono" style="top:50%;left:69%">03</span>
+
+                </div>
+
+                <div class="journey-vignette" aria-hidden="true"></div>
+
+                <div class="journey-plane journey-plane-shadow" id="journeyPlaneShadow" aria-hidden="true">
+                    <img src="jet.webp" alt="" />
+                </div>
+
+                <div class="journey-plane" id="journeyPlane" aria-hidden="true">
+                    <img src="jet.webp" alt="" />
+                    <i class="plane-light plane-light-port"></i>
+                    <i class="plane-light plane-light-starboard"></i>
+                    <i class="plane-light plane-light-beacon"></i>
+                    <i class="plane-light plane-light-strobe plane-light-strobe-left"></i>
+                    <i class="plane-light plane-light-strobe plane-light-strobe-right"></i>
+                </div>
+
+                <div class="journey-copy">
+
+                    <span class="journey-label mono" data-fa="مسیر من / ۰۱ — ۰۳" data-en="MY JOURNEY / 01 — 03">
+                        مسیر من / ۰۱ — ۰۳
+                    </span>
+
+                    <h2 id="journeyTitle" data-fa="از کنجکاوی <em>تا پرواز.</em>"
+                        data-en="From curiosity <em>to takeoff.</em>">
+                        از کنجکاوی <em>تا پرواز.</em>
+                    </h2>
+
+                    <p class="journey-intro" data-fa="هر قدم، بخشی از مسیر تبدیل شدن به توسعه‌دهنده‌ای بهتر است."
+                        data-en="Every step is part of becoming a better developer.">
+                        هر قدم، بخشی از مسیر تبدیل شدن به توسعه‌دهنده‌ای بهتر است.
+                    </p>
+
+                    <ol class="journey-steps">
+
+                        <li class="is-now">
+                            <h3>
+                                <span class="mono">01</span>
+                                <b data-fa="کنجکاوی" data-en="Explore">کنجکاوی</b>
+                            </h3>
+                            <p data-fa="شروع با علاقه به تکنولوژی، بازی و کشف اینکه وب چطور ساخته می‌شود."
+                                data-en="It started with technology, games and curiosity about how the web is made.">
+                                شروع با علاقه به تکنولوژی، بازی و کشف اینکه وب چطور ساخته می‌شود.
+                            </p>
+                        </li>
+
+                        <li>
+                            <h3>
+                                <span class="mono">02</span>
+                                <b data-fa="یادگیری" data-en="Learn">یادگیری</b>
+                            </h3>
+                            <p data-fa="تحصیل مهندسی کامپیوتر و تمرین مداوم HTML، CSS و JavaScript."
+                                data-en="Studying Computer Engineering and consistently practising HTML, CSS and JavaScript.">
+                                تحصیل مهندسی کامپیوتر و تمرین مداوم HTML، CSS و JavaScript.
+                            </p>
+                        </li>
+
+                        <li>
+                            <h3>
+                                <span class="mono">03</span>
+                                <b data-fa="ساختن" data-en="Build">ساختن</b>
+                            </h3>
+                            <p data-fa="تبدیل ایده‌ها به رابط‌های واقعی، پروژه‌های کاربردی و تجربه‌های بهتر."
+                                data-en="Turning ideas into real interfaces, useful projects and better experiences.">
+                                تبدیل ایده‌ها به رابط‌های واقعی، پروژه‌های کاربردی و تجربه‌های بهتر.
+                            </p>
+                        </li>
+
+                    </ol>
+
+                    <span class="journey-scroll-hint mono" data-fa="برای ادامه مسیر اسکرول کن"
+                        data-en="SCROLL TO MOVE FORWARD">
+                        برای ادامه مسیر اسکرول کن
+                    </span>
+
+                </div>
+
+                <div class="journey-stage-foot mono">
+                    <span>HAFEZ HALAKOU</span>
+                    <span>LEARNING IN MOTION ↗</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="content-section skills-section" id="skills">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+                    <span class="section-number mono">02 — TOOLKIT</span>
+                    <span class="section-kicker" data-fa="چیزهایی که با آن‌ها کار می‌کنم"
+                        data-en="WHAT I WORK WITH">چیزهایی که با آن‌ها کار می‌کنم</span>
+                </div>
+
+                <div class="skills-layout">
+
+                    <div class="skills-intro reveal">
+                        <h2 class="section-title" data-fa="ابزارهایم، برای <em>ساختن.</em>"
+                            data-en="My tools, made <em>to build.</em>">
+                            ابزارهایم، برای <em>ساختن.</em>
+                        </h2>
+
+                        <p data-fa="تمرکزم روی ساخت رابط‌های سریع، واکنش‌گرا و خوش‌ساخت است. همیشه هم برای یاد گرفتن ابزارها و تکنیک‌های تازه آماده‌ام."
+                            data-en="My focus is on building fast, responsive and carefully crafted interfaces. I'm always open to learning new tools and techniques.">
+                            تمرکزم روی ساخت رابط‌های سریع، واکنش‌گرا و خوش‌ساخت است. همیشه هم برای یاد گرفتن ابزارها و
+                            تکنیک‌های تازه آماده‌ام.
+                        </p>
+                    </div>
+
+                    <div class="skill-list reveal delay-1">
+
+                        <div class="skill-row">
+                            <div class="skill-name">
+                                <span class="skill-index mono">01</span>
+                                <strong>HTML5</strong>
+                                <span data-fa="ساختار و معنا" data-en="Structure & semantics">ساختار و معنا</span>
+                            </div>
+                            <div class="skill-bar"><i style="--level:100%"></i></div>
+                            <span class="skill-symbol">H</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <div class="skill-name">
+                                <span class="skill-index mono">02</span>
+                                <strong>CSS3</strong>
+                                <span data-fa="استایل و حرکت" data-en="Styling & motion">استایل و حرکت</span>
+                            </div>
+                            <div class="skill-bar"><i style="--level:100%"></i></div>
+                            <span class="skill-symbol">C</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <div class="skill-name">
+                                <span class="skill-index mono">03</span>
+                                <strong>JavaScript</strong>
+                                <span data-fa="تعامل و منطق" data-en="Interaction & logic">تعامل و منطق</span>
+                            </div>
+                            <div class="skill-bar"><i style="--level:100%"></i></div>
+                            <span class="skill-symbol">JS</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <div class="skill-name">
+                                <span class="skill-index mono">04</span>
+                                <strong>Responsive UI</strong>
+                                <span data-fa="طراحی برای همه صفحه‌ها" data-en="Every screen, every size">طراحی برای همه
+                                    صفحه‌ها</span>
+                            </div>
+                            <div class="skill-bar"><i style="--level:100%"></i></div>
+                            <span class="skill-symbol">↗</span>
+                        </div>
+
+                        <p class="skill-note" data-fa="* نوارها المان گرافیکی هستند و رتبه‌بندی مهارت محسوب نمی‌شوند."
+                            data-en="* Bars are decorative elements, not a skill-level rating.">
+                            * نوارها المان گرافیکی هستند و رتبه‌بندی مهارت محسوب نمی‌شوند.
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="tech-tags reveal">
+                    <span class="mono">CURRENTLY EXPLORING</span>
+                    <div>
+                        <b>UI Motion</b>
+                        <b>Accessibility</b>
+                        <b>Clean Code</b>
+                        <b>Web Performance</b>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="content-section work-section section-shell" id="work">
+
+            <div class="section-heading reveal">
+                <span class="section-number mono">03 — SELECTED WORK</span>
+                <span class="section-kicker" data-fa="ایده‌هایی که شکل می‌گیرند" data-en="IDEAS TAKING SHAPE">ایده‌هایی
+                    که شکل می‌گیرند</span>
+            </div>
+
+            <div class="work-heading reveal">
+                <h2 class="section-title" data-fa="از فکر تا <em>صفحه.</em>" data-en="From thought to <em>screen.</em>">
+                    از فکر تا <em>صفحه.</em>
+                </h2>
+
+                <p data-fa="این بخش خانه‌ای برای پروژه‌های فعلی و آینده من است."
+                    data-en="A home for the projects I'm building now and the ones still ahead.">
+                    این بخش خانه‌ای برای پروژه‌های فعلی و آینده من است.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card project-featured reveal tilt-card">
+
+                    <div class="project-visual visual-portfolio">
+
+                        <div class="mock-window">
+                            <div class="mock-bar">
+                                <i></i><i></i><i></i>
+                                <span>hafez.dev</span>
+                            </div>
+
+                            <div class="mock-content">
+                                <div class="mock-line short"></div>
+                                <div class="mock-line long"></div>
+                                <div class="mock-line medium"></div>
+                                <div class="mock-orb"></div>
+                                <div class="mock-button"></div>
+                            </div>
+                        </div>
+
+                        <span class="visual-index mono">01 / 03</span>
+                        <span class="visual-plus">↗</span>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type mono" data-fa="شخصی / وب" data-en="PERSONAL / WEB">شخصی /
+                                وب</span>
+                            <h3 data-fa="پورتفولیوی شخصی" data-en="Personal portfolio">پورتفولیوی شخصی</h3>
+                            <p data-fa="یک فضای دیجیتال برای معرفی من، مسیر یادگیری و کارهایم؛ همین وب‌سایت."
+                                data-en="A digital space to introduce me, my learning journey and my work — this very website.">
+                                یک فضای دیجیتال برای معرفی من، مسیر یادگیری و کارهایم؛ همین وب‌سایت.
+                            </p>
+                        </div>
+
+                        <span class="project-status">
+                            <i></i>
+                            <span data-fa="آنلاین" data-en="LIVE">آنلاین</span>
+                        </span>
+                    </div>
+
+                </article>
+
+                <article class="project-card reveal delay-1 tilt-card">
+
+                    <div class="project-visual visual-gaming">
+
+                        <div class="game-ui">
+                            <div class="game-side">
+                                <i></i><i></i><i></i>
+                            </div>
+
+                            <div class="game-center">
+                                <span class="game-orbit"></span>
+                                <b>GG</b>
+                                <small>PLAYER DASHBOARD</small>
+                            </div>
+
+                            <div class="game-stats">
+                                <i></i><i></i><i></i>
+                            </div>
+                        </div>
+
+                        <span class="visual-index mono">02 / 03</span>
+                        <span class="visual-plus">↗</span>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type mono" data-fa="کانسپت / گیمینگ" data-en="CONCEPT / GAMING">کانسپت
+                                / گیمینگ</span>
+                            <h3 data-fa="داشبورد گیمینگ" data-en="Gaming dashboard">داشبورد گیمینگ</h3>
+                            <p data-fa="ایده‌ای برای یک رابط مدرن با تمرکز روی آمار بازی و تجربه بازیکن."
+                                data-en="A concept for a modern interface focused on game stats and player experience.">
+                                ایده‌ای برای یک رابط مدرن با تمرکز روی آمار بازی و تجربه بازیکن.
+                            </p>
+                        </div>
+
+                        <span class="project-status status-muted">
+                            <i></i>
+                            <span data-fa="ایده" data-en="CONCEPT">ایده</span>
+                        </span>
+                    </div>
+
+                </article>
+
+                <article class="project-card reveal delay-2 tilt-card">
+
+                    <div class="project-visual visual-lab">
+
+                        <div class="lab-shapes">
+                            <span class="shape shape-a"></span>
+                            <span class="shape shape-b"></span>
+                            <span class="shape shape-c"></span>
+                            <span class="shape-cross">✳</span>
+                        </div>
+
+                        <span class="visual-index mono">03 / 03</span>
+                        <span class="visual-plus">↗</span>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type mono" data-fa="تمرین / جاوااسکریپت"
+                                data-en="PRACTICE / JAVASCRIPT">تمرین / جاوااسکریپت</span>
+                            <h3 data-fa="آزمایشگاه تعامل" data-en="Interaction lab">آزمایشگاه تعامل</h3>
+                            <p data-fa="مجموعه‌ای از میکرواینترکشن‌ها و آزمایش‌های کوچک برای وب."
+                                data-en="A collection of micro-interactions and small experiments for the web.">
+                                مجموعه‌ای از میکرواینترکشن‌ها و آزمایش‌های کوچک برای وب.
+                            </p>
+                        </div>
+
+                        <span class="project-status status-muted">
+                            <i></i>
+                            <span data-fa="برای آینده" data-en="PLANNED">برای آینده</span>
+                        </span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="work-footnote reveal"
+                data-fa="پروژه‌های مفهومی با برچسب مشخص شده‌اند؛ جزئیات و لینک پروژه‌های واقعی را بعداً می‌توانی جایگزین کنی."
+                data-en="Concept projects are clearly labelled. You can replace them with real case studies and links as your portfolio grows.">
+                پروژه‌های مفهومی با برچسب مشخص شده‌اند؛ جزئیات و لینک پروژه‌های واقعی را بعداً می‌توانی جایگزین کنی.
+            </p>
+
+        </section>
+
+        <!-- INTERESTS -->
+        <section class="content-section beyond-section" id="interests">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+                    <span class="section-number mono">04 — BEYOND CODE</span>
+                    <span class="section-kicker" data-fa="بیرون از دنیای کد" data-en="OUTSIDE THE EDITOR">بیرون از دنیای
+                        کد</span>
+                </div>
+
+                <div class="beyond-heading reveal">
+
+                    <h2 class="section-title" data-fa="همه‌چیز که <em>کدنویسی نیست.</em>"
+                        data-en="There's more than <em>just code.</em>">
+                        همه‌چیز که <em>کدنویسی نیست.</em>
+                    </h2>
+
+                    <p data-fa="چیزهایی که به من انرژی می‌دهند و نگاهم را تازه نگه می‌دارند."
+                        data-en="The things that keep me energized, curious and sharp.">
+                        چیزهایی که به من انرژی می‌دهند و نگاهم را تازه نگه می‌دارند.
+                    </p>
+
+                </div>
+
+                <div class="interest-grid">
+
+                    <article class="interest-card gaming-card reveal">
+
+                        <div class="interest-top">
+                            <span class="mono">01 / PLAY</span>
+                            <span class="interest-symbol">⌁</span>
+                        </div>
+
+                        <div class="interest-art controller-art">
+                            <div class="controller">
+                                <span class="dpad"></span>
+                                <span class="buttons"><i></i><i></i></span>
+                                <span class="controller-center"></span>
+                            </div>
+                            <span class="pixel pixel-one"></span>
+                            <span class="pixel pixel-two"></span>
+                        </div>
+
+                        <div class="interest-copy">
+                            <span class="interest-label" data-fa="رقابت، داستان، جهان‌های تازه"
+                                data-en="COMPETITION, STORIES, NEW WORLDS">
+                                رقابت، داستان، جهان‌های تازه
+                            </span>
+
+                            <h3 data-fa="گیمینگ" data-en="Gaming">گیمینگ</h3>
+
+                            <p data-fa="برای من بازی‌ها ترکیبی از طراحی، تکنولوژی و تجربه‌اند؛ راهی برای کشف دنیاهای جدید و کمی فاصله گرفتن از روزمرگی."
+                                data-en="Games bring together design, technology and experience — a way to explore new worlds and step outside the everyday.">
+                                برای من بازی‌ها ترکیبی از طراحی، تکنولوژی و تجربه‌اند؛ راهی برای کشف دنیاهای جدید و کمی
+                                فاصله گرفتن از روزمرگی.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="interest-card boxing-card reveal delay-1">
+
+                        <div class="interest-top">
+                            <span class="mono">02 / FOCUS</span>
+                            <span class="interest-symbol">✳</span>
+                        </div>
+
+                        <div class="interest-art boxing-art">
+
+                            <div class="boxing-ring">
+                                <span></span><span></span><span></span>
+                            </div>
+
+                            <div class="glove glove-left"></div>
+                            <div class="glove glove-right"></div>
+
+                            <span class="boxing-star">✳</span>
+
+                        </div>
+
+                        <div class="interest-copy">
+                            <span class="interest-label" data-fa="تمرکز، نظم، استقامت"
+                                data-en="FOCUS, DISCIPLINE, RESILIENCE">
+                                تمرکز، نظم، استقامت
+                            </span>
+
+                            <h3 data-fa="بوکس" data-en="Boxing">بوکس</h3>
+
+                            <p data-fa="بوکس به من یادآوری می‌کند که پیشرفت با تکرار، نظم و بلند شدن بعد از هر زمین خوردن به دست می‌آید."
+                                data-en="Boxing reminds me that progress comes from repetition, discipline and getting back up after every knockdown.">
+                                بوکس به من یادآوری می‌کند که پیشرفت با تکرار، نظم و بلند شدن بعد از هر زمین خوردن به دست
+                                می‌آید.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="content-section education-section section-shell" id="education">
+
+            <div class="section-heading reveal">
+                <span class="section-number mono">05 — EDUCATION</span>
+                <span class="section-kicker" data-fa="مسیر یادگیری" data-en="THE LEARNING PATH">مسیر یادگیری</span>
+            </div>
+
+            <div class="education-layout reveal">
+
+                <div>
+                    <h2 class="section-title" data-fa="همیشه در حال <em>یادگیری.</em>"
+                        data-en="Always in <em>learning mode.</em>">
+                        همیشه در حال <em>یادگیری.</em>
+                    </h2>
+
+                    <p class="education-lead"
+                        data-fa="دانشگاه برای من شروع عمیق‌تری از مسیر دنیای کامپیوتر است؛ مسیری که بیرون از کلاس هم ادامه دارد."
+                        data-en="University is my deeper starting point into the world of computing — a journey that continues well beyond the classroom.">
+                        دانشگاه برای من شروع عمیق‌تری از مسیر دنیای کامپیوتر است؛ مسیری که بیرون از کلاس هم ادامه دارد.
+                    </p>
+                </div>
+
+                <div class="education-card">
+
+                    <div class="education-card-top">
+                        <span class="mono">EDUCATION / 01</span>
+                        <span class="education-badge" data-fa="در حال تحصیل" data-en="CURRENT">در حال تحصیل</span>
+                    </div>
+
+                    <div class="education-icon">⌘</div>
+
+                    <h3 data-fa="مهندسی کامپیوتر" data-en="Computer Engineering">مهندسی کامپیوتر</h3>
+
+                    <p data-fa="دانشگاه شمس گنبد کاووس" data-en="Shams University — Gonbad-e Kavus">
+                        دانشگاه شمس گنبد کاووس
+                    </p>
+
+                    <div class="education-divider"></div>
+
+                    <div class="education-card-bottom">
+                        <span data-fa="دانشجو" data-en="Student">دانشجو</span>
+                        <span class="mono">IRAN</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+
+            <div class="contact-orbit orbit-a"></div>
+            <div class="contact-orbit orbit-b"></div>
+
+            <div class="section-shell contact-inner">
+
+                <div class="section-heading reveal">
+                    <span class="section-number mono">06 — CONTACT</span>
+                    <span class="section-kicker" data-fa="یک شروع تازه؟" data-en="SOMETHING IN MIND?">یک شروع
+                        تازه؟</span>
+                </div>
+
+                <div class="contact-main reveal">
+
+                    <p class="contact-overline" data-fa="برای همکاری، ایده یا فقط یک گفت‌وگوی خوب"
+                        data-en="FOR COLLABORATIONS, IDEAS OR JUST A GOOD CONVERSATION">
+                        برای همکاری، ایده یا فقط یک گفت‌وگوی خوب
+                    </p>
+
+                    <h2 data-fa="بیایید چیزی <em>بسازیم.</em>" data-en="Let's make<br><em>something matter.</em>">
+                        بیایید چیزی <em>بسازیم.</em>
+                    </h2>
+
+                    <a class="contact-button" href="mailto:hello@yourdomain.com">
+                        <span data-fa="ارسال ایمیل" data-en="Send an email">ارسال ایمیل</span>
+                        <span>↗</span>
+                    </a>
+
+                    <p class="email-hint" data-fa="آدرس ایمیل نمونه است؛ قبل از انتشار، آن را با ایمیل خودت جایگزین کن."
+                        data-en="Sample email address — replace it with your own before publishing.">
+                        آدرس ایمیل نمونه است؛ قبل از انتشار، آن را با ایمیل خودت جایگزین کن.
+                    </p>
+
+                </div>
+
+                <div class="contact-bottom reveal">
+
+                    <div>
+                        <span class="contact-mini-label mono" data-fa="شبکه‌های اجتماعی" data-en="FIND ME ONLINE">
+                            شبکه‌های اجتماعی
+                        </span>
+
+                        <div class="social-links">
+                            <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub
+                                <span>↗</span></a>
+                            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">LinkedIn
+                                <span>↗</span></a>
+                            <a href="https://instagram.com/yourusername" target="_blank" rel="noreferrer">Instagram
+                                <span>↗</span></a>
+                        </div>
+                    </div>
+
+                    <a class="back-top" href="#top">
+                        <span data-fa="بازگشت به بالا" data-en="BACK TO TOP">بازگشت به بالا</span>
+                        <b>↑</b>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer section-shell">
+
+        <a class="footer-brand" href="#top">H<span>.</span></a>
+
+        <p data-fa="با دقت، کنجکاوی و کمی کافئین ساخته شده."
+            data-en="Built with care, curiosity and a little caffeine.">
+            با دقت، کنجکاوی و کمی کافئین ساخته شده.
+        </p>
+
+        <span class="mono">© <span id="year"></span> HAFEZ HALAKOU</span>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
